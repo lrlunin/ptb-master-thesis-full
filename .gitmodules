@@ -1,0 +1,9 @@
+[submodule "master-thesis-latex"]
+	path = master-thesis-latex
+	url = https://github.com/lrlunin/master-thesis-ptb.git
+[submodule "master-thesis-dl-model"]
+	path = master-thesis-dl-model
+	url = https://github.com/lrlunin/high-res-low-field-mri.git
+[submodule "master-thesis-figures"]
+	path = master-thesis-figures
+	url = https://github.com/lrlunin/master-thesis-analysis.git
